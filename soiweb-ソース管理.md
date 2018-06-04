@@ -25,14 +25,24 @@ soiwebでは以前はソース管理にDropBoxを用いていたが、差分フ�
 
 **チェック者**　　
 1. masterブランチでローカルにリモートの変更を反映
-`git pull origin master`　　
+
+  `git pull origin master`　　
+
 2. チェック対象のブランチに移動　　
-`git checkout origin/ブランチ名`　　
+
+  `git checkout origin/ブランチ名`　　
+
 3. 作成されたページをブラウザで開いてチェック(コードチェックはエディタからでも、GitHub上からでもどちらでもok)　　
-Macの場合: `open ファイル名`　　
-Winの場合: `ファイル名`　　
+
+  Macの場合: `open ファイル名`　　
+
+  Winの場合: `ファイル名`　　
 4. チェック結果を伝える　　
+
 暫定：github上で対象プルリクにコメント(通知on前提)　　
+
 （個人的には今まで通りslackでのやりとりが良いかと。）　　
+
 **２次チェック担当者はチェック後修正がなければプルリクをマージする**　　
+
 (緑のMerge pull requestをクリック)　　
