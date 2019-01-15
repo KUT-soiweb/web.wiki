@@ -18,37 +18,37 @@
  * [VirtualBox](https://www.virtualbox.org/)をダウンロード
 
  * terminalで
- `vagrant box add centos7 https://github.com/tommy-muehle/puppet-vagrant-boxes    /releases/download/1.1.0/centos-7.0-x86_64.box`
+ `$ vagrant box add centos7 https://github.com/tommy-muehle/puppet-vagrant-boxes    /releases/download/1.1.0/centos-7.0-x86_64.box`
 
 ## 2.仮想環境の構築
  1.でVirtualBoxをダウンロードしたときに、ホームディレクトリあたりに「VirtualBox」というディレクトリができてる、多分
 
- `mkdir VirtualBox/check(<-任意のディレクトリ名、ここではcheckに)`
+ `$ mkdir VirtualBox/check(<-任意のディレクトリ名、ここではcheckに)`
  
- `cd VirtualBox/check`
+ `$ cd VirtualBox/check`
 
- `vagrant init centos7`
+ `$ vagrant init centos7`
 
- このとき「Vagrantfile」というファイルができていることを`ls`などで確認
+ このとき「Vagrantfile」というファイルができていることを`$ ls`などで確認
 
 ## 3.仮想環境の起動
- `cd VirtualBox/check`
+ `$ cd VirtualBox/check`
 
- `vagrant up`仮想マシン起動
+ `$ vagrant up`仮想マシン起動
 
- `vagrant ssh`ログイン
+ `$ vagrant ssh`ログイン
 
 ### 補足
- `vagrant halt`仮想マシン停止
+ `$ vagrant halt`仮想マシン停止
 
- `vagrant reload`仮想マシン再起動
+ `$ vagrant reload`仮想マシン再起動
 
- `vagrant destroy`仮想マシン削除
+ `$ vagrant destroy`仮想マシン削除
 
- `exit`仮想マシンからログアウト
+ `$ exit`仮想マシンからログアウト
 
 ## 4.各種設定
- 仮想マシンが起動することを確認したら、一度`exit`でログアウトし、
+ 仮想マシンが起動することを確認したら、一度`$ exit`でログアウトし、
 
  Vagrantfileの３５行目くらい？のipアドレスについての記述のコメントを外し有効にする
 
@@ -58,7 +58,7 @@
 
  `  config.vm.network "private_network", ip: "192.168.33.10"`
 
- `vagrant reload`
+ `$ vagrant reload`
 
 # 続く
 
