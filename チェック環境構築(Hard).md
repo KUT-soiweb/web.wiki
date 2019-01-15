@@ -52,11 +52,11 @@
 
  Vagrantfileの３５行目くらい？のipアドレスについての記述のコメントを外し有効にする
 
- `# config.vm.network "forwarded_port", guest: 80, host: 8080, host_ip: "127    .0.0.1"`
+ `# config.vm.network "private_network", ip: "192.168.33.10"`
 
 　　↓
 
- ` config.vm.network "forwarded_port", guest: 80, host: 8080, host_ip: "127    .0.0.1"`
+ `  config.vm.network "private_network", ip: "192.168.33.10"`
 
  `vagrant reload`
 
