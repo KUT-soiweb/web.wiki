@@ -1,9 +1,9 @@
 # はじめに
 個人的に使っているチェック環境を共有します。
 
-普通にサーバを通さずにローカルでページのチェックをした場合、headerやfooterが表示されないので、
+普通にサーバを通さずにローカルでページのチェックをした場合、headerやfooterが表示されません。(ssiを使っているため)
 
-ここでは仮想環境を構築して、そこにサーバを立てることにより、ウンタラカンタラ
+そこで仮想環境を構築し、そこにサーバを立てることにより、ウンタラカンタラ
 
 全て無料です
 
@@ -60,7 +60,24 @@
 
  `$ vagrant reload`
 
-# 続く
+ `$ vagrant ssh`
+
+## 5.環境構築
+ `$ sudo su`
+
+ `# yum install -y httpd`
+
+ `# `
+
+## 6.test
+ `# cd /var/www/html`
+
+ `# vim index.html` -> ファイル名はindex.htmlで、vimじゃなくてもとりあえず新規作成+中身かけたらok
+
+ `systemctl start httpd`
+
+ `systemctl stop firewalld`
+
 
 
 
