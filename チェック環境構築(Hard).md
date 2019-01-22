@@ -95,6 +95,9 @@
 
 ## 6.gitの準備
  `$ sudo su`
+
  `# yum install -y git`
+
  `# cd /var/www/html`
- `# clone `
+
+ `# git clone https://github.com/KUT-soiweb/web.git`
