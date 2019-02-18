@@ -103,6 +103,8 @@
  `# cd /var/www/html`
 
  `# git clone https://[githubのユーザ名]@github.com/KUT-soiweb/web.git`
+
+Document root
  
 ## 7.ファイル作成やチェック
  `git pull`や`git checkout`などチェックなどに必要な下準備は同じなので割愛
