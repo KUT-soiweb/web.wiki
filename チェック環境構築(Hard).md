@@ -100,4 +100,12 @@
 
  `# cd /var/www/html`
 
- `# git clone https://github.com/KUT-soiweb/web.git`
+ `# git clone https://[githubのユーザ名]@github.com/KUT-soiweb/web.git`
+
+cloneエラー別
+
+ `fatal: unable to access 'https://huncro@github.com/KUT-soiweb/web.git/':     Peer reports incompatible or unsupported protocol version.`
+
+ ->
+
+ `yum update -y nss curl libcurl`   
