@@ -111,8 +111,11 @@ DocumentRoot "/var/www/html/web"
 
 
 `LoadModule include_module modules/mod_include.so
+
   <Directory /var/www/html/web>
+
     Options Includes Indexes FollowSymLinks
+
   </Directory>`
 
 `# systemctl restart httpd` 
