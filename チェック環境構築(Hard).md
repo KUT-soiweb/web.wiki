@@ -105,7 +105,18 @@
  `# git clone https://[githubのユーザ名]@github.com/KUT-soiweb/web.git`
 
 Document root
- 
+119行目
+DocumentRoot "/var/www/html"
+DocumentRoot "/var/www/html/web"
+
+
+`LoadModule include_module modules/mod_include.so
+  <Directory /var/www/html/web>
+    Options Includes Indexes FollowSymLinks
+  </Directory>`
+
+`# systemctl restart httpd` 
+
 ## 7.ファイル作成やチェック
  `# git pull`や`# git checkout`などチェックなどに必要な下準備は同じなので割愛
 
