@@ -11,6 +11,8 @@
 
 細かい説明は省きます
 
+それぞれの手順でエラーが出たら、都度エラーをコピペしてググってください
+
 # 手順
 ## 1.仮想環境の準備
  * [vagrant](https://www.vagrantup.com/)をダウンロード
@@ -82,7 +84,7 @@
 
  `systemctl stop firewalld`
 
- ブラウザのシークレットモードで「192.168.33.10」にアクセス
+ ブラウザのシークレットモードで「192.168.33.10」にアクセス（ページが更新されていないなどが多々あるためシークレットモードが良いかと）
 
 ### error
  「このサイトにアクセスできません」 -> apacheが起動できていない
@@ -101,11 +103,15 @@
  `# cd /var/www/html`
 
  `# git clone https://[githubのユーザ名]@github.com/KUT-soiweb/web.git`
+ 
+## 7.ファイル作成やチェック
+ `git pull`や`git checkout`などチェックなどに必要な下準備は同じなので割愛
 
-cloneエラー別
+ `systemctl start httpd`と`systemctl stop firewalld`が実行されていることを確認
 
- `fatal: unable to access 'https://huncro@github.com/KUT-soiweb/web.git/':     Peer reports incompatible or unsupported protocol version.`
+ shtmlファイルはApacthは初期状態では認識してくれないのでipアドレスの後にファイル名を指定する必要がある
 
- ->
+  例:192.168.33.10/oc_2018/index.shtml
 
- `yum update -y nss curl libcurl`   
+## 終
+ 「やったー！ヘッダーやフッターが表示されてる！」
