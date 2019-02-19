@@ -131,3 +131,4 @@
 
  注意点として、仮想環境を一回落とすと、`# systemctl start httpd`と`# systemctl stop firewalld`を再実行することを忘れないように
 
+gucci.
