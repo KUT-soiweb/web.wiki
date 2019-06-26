@@ -40,7 +40,7 @@ Git及びGitHubについては、以下の資料に最低限の説明を記載�
 `$ git push origin ブランチ名`
 7. プルリクエスト<br>
 説明がめんどくさいので、わからなければ[勉強会資料](https://github.com/KUT-soiweb/web/files/2067515/github.pdf)p.40~を参照  
-何を更新・修正したのかConversationに記述しておくとチェック者が楽
+(何を更新・修正したのかConversationに記述しておくとチェック者が楽)
 8. 担当を指定してチェックしてもらう
 9. 担当者のチェック後、修正があれば修正し、再びadd,commit,push
 
